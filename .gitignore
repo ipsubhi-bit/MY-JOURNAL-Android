@@ -5,3 +5,7 @@ local.properties
 .idea/
 *.iml
 .tools/
+keystore.properties
+*.jks
+*.keystore
+play/release/

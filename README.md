@@ -32,10 +32,13 @@ Get `app-release.apk` from the [Releases](../../releases) page and open it on yo
 - The system font is used, so the Samsung font choice and large text sizes are respected.
 
 ## Build
-You need JDK 17 and the Android SDK (API 35). Android Studio has both.
+You need JDK 17 and the Android SDK (API 36). Android Studio has both.
 ```powershell
 .\gradlew.bat assembleRelease
 ```
 On macOS or Linux, run `./gradlew assembleRelease`.
 
-The APK is written to `app/build/outputs/apk/release/app-release.apk`. It is signed with the debug key so you can sideload it. Use your own key for the Play Store.
+The APK is written to `app/build/outputs/apk/release/app-release.apk`. Without an upload key it is signed with the debug key, which is fine for sideloading.
+
+## Google Play
+See [play/PUBLISHING.md](play/PUBLISHING.md) for the upload key, the `bundleRelease` AAB, store listing text and graphics, and Data safety answers. Privacy policy: [PRIVACY.md](PRIVACY.md).
